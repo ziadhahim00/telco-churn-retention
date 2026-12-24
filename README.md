@@ -45,7 +45,7 @@ The two are never compared on F1 against silhouette. They are compared on one sh
 
 ## Quick start
 
-Python 3.13. The trained model is included, so no dataset is needed to score customers.
+Python 3.13. The trained model and the dataset are included.
 
 ```bash
 python3.13 -m venv .venv && source .venv/bin/activate
@@ -65,13 +65,9 @@ rejected with line numbers. Customers already marked as churned are left out.
 
 ## Reproduce the analysis
 
-Download the dataset as described in [data/README.md](data/README.md), then:
-
 ```bash
 ./run_analysis.sh        # cross-validation, final-test check, figures, tests
 ```
-
-Without the dataset, `pytest` runs the tests that do not need it and skips the rest.
 
 ## Repository guide
 
@@ -80,6 +76,7 @@ Without the dataset, `pytest` runs the tests that do not need it and skips the r
 | [notebooks/telco_churn_retention.ipynb](notebooks/telco_churn_retention.ipynb) | Guided analysis with outputs |
 | `src/churn_retention/` | Validation, preprocessing, training, prediction, segmentation, ranking, CLI |
 | `analysis/` | Scripts behind every stored result |
+| [data/](data/README.md) | The public IBM sample and its source |
 | `results/`, `figures/` | Aggregated results only, no customer rows |
 | `models/` | Trained model and its manifest |
 
