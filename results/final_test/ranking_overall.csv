@@ -1,0 +1,5 @@
+method,roc_auc,roc_auc_lo,roc_auc_hi,pr_auc,pr_auc_lo,pr_auc_hi
+Risk model,0.838415,0.816412,0.860352,0.629727,0.579281,0.684273
+Rule B (lookup table),0.827640,0.804292,0.849433,0.586658,0.536959,0.636086
+"Rule A (contract, tenure)",0.792077,0.765458,0.817662,0.543983,0.493306,0.600156
+Segment churn rate only,0.725738,0.699023,0.750705,0.414602,0.375272,0.451796

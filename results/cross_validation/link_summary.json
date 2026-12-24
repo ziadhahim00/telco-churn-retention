@@ -1,0 +1,17 @@
+{
+  "n": 5634,
+  "churners": 1495,
+  "base_rate": 0.2653532126375577,
+  "oof_auc": 0.8437354603126633,
+  "deviance_explained_risk_model": 0.2734447125180982,
+  "deviance_explained_segment_only": 0.11457898150905088,
+  "deviance_explained_risk_plus_segment": 0.27340466613826575,
+  "share_of_risk_score_variance_between_segments": 0.4986736940765852,
+  "heldout_segment_agreement": 0.9971600993965212,
+  "heldout_churn_rate_by_segment": {
+    "LH": 0.15876641918903484,
+    "LL": 0.04699738903394256,
+    "SH": 0.4727463312368973,
+    "SL": 0.23076923076923078
+  }
+}

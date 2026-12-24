@@ -1,0 +1,46 @@
+encoded_feature,coefficient
+tenure,-0.679306
+Contract_Two year,-0.316624
+InternetService_DSL,-0.228402
+OnlineSecurity_Yes,-0.175425
+PaperlessBilling_No,-0.163313
+TechSupport_Yes,-0.156349
+MultipleLines_No,-0.134294
+Contract_One year,-0.127923
+PaymentMethod_Credit card (automatic),-0.122710
+PaymentMethod_Bank transfer (automatic),-0.102325
+Dependents_Yes,-0.099787
+SeniorCitizen_0,-0.080358
+OnlineSecurity_No internet service,-0.066774
+DeviceProtection_No internet service,-0.066774
+TechSupport_No internet service,-0.066774
+OnlineBackup_No internet service,-0.066774
+InternetService_No,-0.066774
+StreamingTV_No internet service,-0.066774
+StreamingMovies_No internet service,-0.066774
+PhoneService_Yes,-0.066771
+OnlineBackup_Yes,-0.064843
+StreamingTV_No,-0.035111
+StreamingMovies_No,-0.033129
+PaymentMethod_Mailed check,-0.031789
+Partner_Yes,-0.024756
+DeviceProtection_Yes,-0.014302
+gender_Female,-0.006721
+gender_Male,0.006053
+Partner_No,0.024088
+MultipleLines_No phone service,0.066103
+PhoneService_No,0.066103
+MultipleLines_Yes,0.067522
+SeniorCitizen_1,0.079690
+DeviceProtection_No,0.080408
+Dependents_No,0.099118
+StreamingMovies_Yes,0.099235
+StreamingTV_Yes,0.101217
+OnlineBackup_No,0.130949
+PaperlessBilling_Yes,0.162645
+TechSupport_No,0.222455
+MonthlyCharges,0.231552
+OnlineSecurity_No,0.241530
+PaymentMethod_Electronic check,0.256155
+InternetService_Fiber optic,0.294508
+Contract_Month-to-month,0.443880

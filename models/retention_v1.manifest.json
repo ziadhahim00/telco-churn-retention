@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "file": "retention_v1.joblib",
+  "sha256": "5b5adea29135abb7dacc2d78b9170e2ca5b4841aa80cef381a6e06fc38533afb",
+  "scikit_learn": "1.9.1",
+  "training_rows": 5634,
+  "training_churners": 1495
+}

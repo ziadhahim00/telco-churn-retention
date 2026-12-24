@@ -1,0 +1,46 @@
+comparison,metric,capacity,difference,lo,hi
+Risk model minus Rule B (lookup table),precision,0.050000,0.084139,0.030540,0.146673
+Risk model minus Rule B (lookup table),recall,0.050000,0.015871,0.005797,0.027494
+Risk model minus Rule B (lookup table),precision,0.100000,0.022290,-0.009869,0.052179
+Risk model minus Rule B (lookup table),recall,0.100000,0.008394,-0.003737,0.019815
+Risk model minus Rule B (lookup table),precision,0.200000,0.042632,0.019912,0.058688
+Risk model minus Rule B (lookup table),recall,0.200000,0.032138,0.015022,0.044522
+Risk model minus Rule B (lookup table),precision,0.330000,0.014837,0.002686,0.025694
+Risk model minus Rule B (lookup table),recall,0.330000,0.018450,0.003397,0.032131
+Risk model minus Rule B (lookup table),roc_auc,,0.015179,0.009415,0.020839
+"Risk model minus Rule A (contract, tenure)",precision,0.050000,0.189650,0.135787,0.255025
+"Risk model minus Rule A (contract, tenure)",recall,0.050000,0.035773,0.025413,0.048073
+"Risk model minus Rule A (contract, tenure)",precision,0.100000,0.140417,0.094572,0.185601
+"Risk model minus Rule A (contract, tenure)",recall,0.100000,0.052880,0.035695,0.070295
+"Risk model minus Rule A (contract, tenure)",precision,0.200000,0.135567,0.103306,0.161940
+"Risk model minus Rule A (contract, tenure)",recall,0.200000,0.102197,0.077396,0.122181
+"Risk model minus Rule A (contract, tenure)",precision,0.330000,0.081269,0.064083,0.097926
+"Risk model minus Rule A (contract, tenure)",recall,0.330000,0.101057,0.079534,0.121305
+"Risk model minus Rule A (contract, tenure)",roc_auc,,0.066703,0.056330,0.077311
+Risk model minus Segment churn rate only,precision,0.050000,0.358448,0.300179,0.425700
+Risk model minus Segment churn rate only,recall,0.050000,0.067614,0.056210,0.081029
+Risk model minus Segment churn rate only,precision,0.100000,0.290509,0.246752,0.332711
+Risk model minus Segment churn rate only,recall,0.100000,0.109402,0.092248,0.126326
+Risk model minus Segment churn rate only,precision,0.200000,0.216152,0.186133,0.240091
+Risk model minus Segment churn rate only,recall,0.200000,0.162945,0.140317,0.180926
+Risk model minus Segment churn rate only,precision,0.330000,0.106507,0.088686,0.123323
+Risk model minus Segment churn rate only,recall,0.330000,0.132440,0.110853,0.152890
+Risk model minus Segment churn rate only,roc_auc,,0.130554,0.118439,0.142783
+Risk model minus Diagnostic: 3 clustering variables,precision,0.050000,0.007092,-0.035461,0.070922
+Risk model minus Diagnostic: 3 clustering variables,recall,0.050000,0.001338,-0.006645,0.013013
+Risk model minus Diagnostic: 3 clustering variables,precision,0.100000,-0.014210,-0.046181,0.017762
+Risk model minus Diagnostic: 3 clustering variables,recall,0.100000,-0.005351,-0.017354,0.006523
+Risk model minus Diagnostic: 3 clustering variables,precision,0.200000,0.047028,0.023070,0.065661
+Risk model minus Diagnostic: 3 clustering variables,recall,0.200000,0.035452,0.016956,0.049866
+Risk model minus Diagnostic: 3 clustering variables,precision,0.330000,0.045724,0.032275,0.057558
+Risk model minus Diagnostic: 3 clustering variables,recall,0.330000,0.056856,0.040726,0.070914
+Risk model minus Diagnostic: 3 clustering variables,roc_auc,,0.030215,0.023625,0.036922
+Risk model minus Diagnostic: risk model + segment,precision,0.050000,0.000000,-0.007092,0.017730
+Risk model minus Diagnostic: risk model + segment,recall,0.050000,0.000000,-0.001301,0.003354
+Risk model minus Diagnostic: risk model + segment,precision,0.100000,0.000000,-0.007105,0.005329
+Risk model minus Diagnostic: risk model + segment,recall,0.100000,0.000000,-0.002701,0.002066
+Risk model minus Diagnostic: risk model + segment,precision,0.200000,0.002662,-0.003571,0.006211
+Risk model minus Diagnostic: risk model + segment,recall,0.200000,0.002007,-0.002797,0.004654
+Risk model minus Diagnostic: risk model + segment,precision,0.330000,0.002152,-0.002152,0.003228
+Risk model minus Diagnostic: risk model + segment,recall,0.330000,0.002676,-0.002697,0.004096
+Risk model minus Diagnostic: risk model + segment,roc_auc,,0.000029,-0.000235,0.000283

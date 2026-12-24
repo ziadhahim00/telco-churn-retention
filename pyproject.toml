@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "churn-retention"
+version = "1.0.0"
+description = "Risk-ranked contact lists and customer segments for telecom retention"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy==2.5.3", "pandas==3.0.5", "scikit-learn==1.9.1", "scipy==1.18.1", "joblib==1.6.0"]
+
+[project.scripts]
+churn-retention = "churn_retention.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

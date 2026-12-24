@@ -1,0 +1,9 @@
+priority,customer_id,risk_score,risk_band,segment,segment_name,contact_idea_untested
+1,DEMO-008,0.5055,>=0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+2,DEMO-006,0.4825,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+3,DEMO-010,0.4679,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+4,DEMO-025,0.4538,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+5,DEMO-001,0.4122,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+6,DEMO-026,0.4083,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+7,DEMO-034,0.3560,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"
+8,DEMO-038,0.3547,0.35-0.50,SH,"Shorter tenure, higher charges","Personal call: technical-support check, then contract options"

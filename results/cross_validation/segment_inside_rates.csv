@@ -1,0 +1,48 @@
+segment,feature,level,customers,churn_rate
+SH,Contract,Month-to-month,1652,0.531477
+SH,Contract,One year,209,0.114833
+SH,Contract,Two year,43,0.000000
+SH,InternetService,DSL,563,0.195382
+SH,InternetService,Fiber optic,1341,0.590604
+SH,TechSupport,No,1454,0.537139
+SH,TechSupport,Yes,450,0.268889
+SH,PaymentMethod,Bank transfer (automatic),280,0.328571
+SH,PaymentMethod,Credit card (automatic),280,0.335714
+SH,PaymentMethod,Electronic check,1019,0.585868
+SH,PaymentMethod,Mailed check,325,0.366154
+SL,Contract,Month-to-month,871,0.312285
+SL,Contract,One year,207,0.038647
+SL,Contract,Two year,134,0.007463
+SL,InternetService,DSL,511,0.391389
+SL,InternetService,No,701,0.115549
+SL,TechSupport,No,426,0.422535
+SL,TechSupport,No internet service,701,0.115549
+SL,TechSupport,Yes,85,0.235294
+SL,PaymentMethod,Bank transfer (automatic),156,0.211538
+SL,PaymentMethod,Credit card (automatic),172,0.145349
+SL,PaymentMethod,Electronic check,256,0.425781
+SL,PaymentMethod,Mailed check,628,0.181529
+LH,Contract,Month-to-month,458,0.340611
+LH,Contract,One year,560,0.160714
+LH,Contract,Two year,734,0.042234
+LH,InternetService,DSL,627,0.043062
+LH,InternetService,Fiber optic,1125,0.222222
+LH,TechSupport,No,728,0.237637
+LH,TechSupport,Yes,1024,0.101562
+LH,PaymentMethod,Bank transfer (automatic),562,0.119217
+LH,PaymentMethod,Credit card (automatic),536,0.104478
+LH,PaymentMethod,Electronic check,516,0.281008
+LH,PaymentMethod,Mailed check,138,0.065217
+LL,Contract,Month-to-month,121,0.165289
+LL,Contract,One year,197,0.040609
+LL,Contract,Two year,448,0.015625
+LL,InternetService,DSL,236,0.105932
+LL,InternetService,Fiber optic,17,0.176471
+LL,InternetService,No,513,0.013645
+LL,TechSupport,No,163,0.141104
+LL,TechSupport,No internet service,513,0.013645
+LL,TechSupport,Yes,90,0.055556
+LL,PaymentMethod,Bank transfer (automatic),246,0.036585
+LL,PaymentMethod,Credit card (automatic),225,0.026667
+LL,PaymentMethod,Electronic check,100,0.140000
+LL,PaymentMethod,Mailed check,195,0.030769
